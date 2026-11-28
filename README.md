@@ -44,7 +44,7 @@ Identifier columns (`InvoiceNo`, `StockCode`, `CustomerID`, `Description`) are *
 
 | Column | Description |
 |---|---|
-| `InvoiceNo` | Invoice number (prefix `C` = cancellation) |
+| `InvoiceNo` | Invoice number |
 | `StockCode` | Product code |
 | `Description` | Product name |
 | `Quantity` | Units per transaction |
